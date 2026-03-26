@@ -1,0 +1,5 @@
+{
+  "name": "Math Exam Generator",
+  "description": "Generate math exams based on a matrix and export to Word.",
+  "requestFramePermissions": []
+}
